@@ -1,0 +1,100 @@
+export default function HarvestingTheFuture() {
+  return (
+    <div className="font-sans text-gray-800">
+      {/* Hero Section */}
+      <section className="bg-green-100 p-10 text-center rounded-b-3xl shadow-lg">
+        <h1 className="text-4xl font-bold mb-2">Harvesting the Future</h1>
+        <p className="text-xl">Empowering Smallholder Farmers with AI</p>
+        <div className="mt-6 space-x-4">
+          <button className="bg-green-600 text-white px-4 py-2 rounded-xl">Download App</button>
+          <button className="bg-white border border-green-600 text-green-600 px-4 py-2 rounded-xl">Watch Demo</button>
+        </div>
+      </section>
+
+      {/* About the Problem */}
+      <section className="p-8">
+        <h2 className="text-2xl font-semibold mb-4">The Problem</h2>
+        <p>
+          Smallholder farmers often face challenges such as lack of access to timely agricultural advice, market prices, and low digital literacy. These factors contribute to crop losses, poor yields, and unfair market practices.
+        </p>
+      </section>
+
+      {/* Our Solution */}
+      <section className="p-8 bg-gray-100 rounded-xl">
+        <h2 className="text-2xl font-semibold mb-4">Our Solution</h2>
+        <p>
+          An AI-powered mobile app that delivers voice-enabled, multilingual advisory, predictive analytics, and a digital marketplace. Offline support ensures accessibility in remote areas.
+        </p>
+      </section>
+
+      {/* Features */}
+      <section className="p-8">
+        <h2 className="text-2xl font-semibold mb-4">Key Features</h2>
+        <ul className="list-disc ml-6 space-y-2">
+          <li>🎙 Voice-Enabled Advisory (via Gemini APIs)</li>
+          <li>📊 Predictive Analytics for crop & weather insights</li>
+          <li>🌾 AI-based Pest & Disease Detection</li>
+          <li>🛒 Digital Marketplace for fair pricing</li>
+          <li>📶 Offline Mode for low-connectivity areas</li>
+          <li>🌐 Multilingual Support for diverse communities</li>
+          <li>💰 Loan Facilitation via farm productivity data</li>
+        </ul>
+      </section>
+
+      {/* How it Works */}
+      <section className="p-8 bg-gray-50">
+        <h2 className="text-2xl font-semibold mb-4">How It Works</h2>
+        <ol className="list-decimal ml-6 space-y-2">
+          <li>Farmer speaks a query in their local language</li>
+          <li>Gemini API converts speech to text and understands the intent</li>
+          <li>ML models analyze relevant data and generate a response</li>
+          <li>The response is read back to the farmer in their language</li>
+          <li>Farmer receives recommendations or accesses the marketplace</li>
+        </ol>
+      </section>
+
+      {/* Tech Stack */}
+      <section className="p-8">
+        <h2 className="text-2xl font-semibold mb-4">Technologies Used</h2>
+        <ul className="list-disc ml-6 space-y-1">
+          <li>IDX Platform – For scalable deployment</li>
+          <li>Gemini APIs – For NLP and voice interaction</li>
+          <li>TensorFlow – Predictive analytics & image diagnosis</li>
+          <li>REST APIs – External data integrations</li>
+          <li>SQLite – Local storage for offline use</li>
+          <li>Android SDK – Mobile development</li>
+        </ul>
+      </section>
+
+      {/* Impact and USP */}
+      <section className="p-8 bg-green-50 rounded-xl">
+        <h2 className="text-2xl font-semibold mb-4">Our Impact & USP</h2>
+        <p>
+          What sets us apart is our voice-first, multilingual interface with offline support. This ensures even the most remote farmers can access intelligent farming solutions, market access, and financial opportunities.
+        </p>
+      </section>
+
+      {/* Future Development */}
+      <section className="p-8">
+        <h2 className="text-2xl font-semibold mb-4">Future Roadmap</h2>
+        <ul className="list-disc ml-6 space-y-1">
+          <li>IoT integration for real-time field monitoring</li>
+          <li>Livestock health & productivity tracking</li>
+          <li>Blockchain for supply chain transparency</li>
+          <li>Microfinance partnerships and in-app loan access</li>
+        </ul>
+      </section>
+
+      {/* Contact & Links */}
+      <section className="p-8 text-center">
+        <h2 className="text-2xl font-semibold mb-4">Get Involved</h2>
+        <p>Explore our code, watch the demo, or join the mission.</p>
+        <div className="mt-4 space-x-4">
+          <a href="#" className="text-green-600 underline">GitHub Repo</a>
+          <a href="#" className="text-green-600 underline">Demo Video</a>
+          <a href="#" className="text-green-600 underline">Live MVP</a>
+        </div>
+      </section>
+    </div>
+  );
+}
